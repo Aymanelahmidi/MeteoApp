@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Nuage + éclair -->
+    <path android:fillColor="#546E7A"
+        android:pathData="M36,26 H10 A8,8 0 0,1 10,10 A8,8 0 0,1 24,6
+                          A9,9 0 0,1 40,16 A7,7 0 0,1 36,26 Z"/>
+    <path android:fillColor="#FFC107"
+        android:pathData="M26,28 L20,38 L24,38 L20,46 L30,34 L26,34 Z"/>
+</vector>

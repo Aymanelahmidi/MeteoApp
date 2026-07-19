@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Nuage pluie -->
+    <path android:fillColor="#78909C"
+        android:pathData="M36,28 H10 A8,8 0 0,1 10,12 A8,8 0 0,1 24,8
+                          A9,9 0 0,1 40,18 A7,7 0 0,1 36,28 Z"/>
+    <path android:strokeColor="#1565C0" android:strokeWidth="2.5"
+        android:pathData="M16,32 L14,40 M24,32 L22,40 M32,32 L30,40"/>
+</vector>

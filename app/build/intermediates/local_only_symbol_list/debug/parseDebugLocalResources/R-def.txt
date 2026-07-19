@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_clear
+drawable ic_clouds
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_rain
+drawable ic_thunderstorm
+id buttonOK
+id editTextVille
+id imageView
+id listViewMeteo
+id textView2
+id textViewDate
+id textViewHumidite
+id textViewPression
+id textViewTempMAX
+id textViewTempMin
+layout activity_main
+layout list_item_layout
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.MeteoApp
+style Theme.MeteoApp
+xml backup_rules
+xml data_extraction_rules
